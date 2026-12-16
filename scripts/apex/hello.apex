@@ -5,4 +5,6 @@
 // You can also execute the entire file by running the command:
 //     SFDX: Execute Anonymous Apex with Editor Contents
 
-FreeCurrencyApiConverter.getUpdatedCurrencyRates('INR');
+//FreeCurrencyApiConverter.getUpdatedCurrencyRates('INR');
+
+PostGridAddressVerification.veifyStructuredAddress();
