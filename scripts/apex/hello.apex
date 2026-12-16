@@ -7,4 +7,4 @@
 
 //FreeCurrencyApiConverter.getUpdatedCurrencyRates('INR');
 
-PostGridAddressVerification.veifyStructuredAddress();
+Database.executeBatch(new PostGridBatchAddressVerification());
