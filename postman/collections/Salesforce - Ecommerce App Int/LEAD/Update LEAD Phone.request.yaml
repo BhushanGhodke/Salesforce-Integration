@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/sobjects/Lead/00QgL00000nB33BUAS"
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"Phone\":123456\r\n}"
+settings: {}
+order: 4000

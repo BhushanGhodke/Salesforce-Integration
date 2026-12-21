@@ -1,0 +1,6 @@
+name: ZOHO
+values:
+  - key: zoho client id
+    value: ""
+  - key: zoho client secret
+    value: ""

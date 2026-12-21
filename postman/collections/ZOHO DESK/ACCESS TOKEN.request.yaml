@@ -1,0 +1,15 @@
+$kind: http-request
+url: https://accounts.zoho.in/oauth/v2/token
+method: POST
+body:
+  type: urlencoded
+  content:
+    client_id: "{{zoho client id}}"
+    client_secret: "{{zoho client secret}}"
+    grant_type: authorization_code
+    code: "{{zoho_oauth_token_0nm5}}"
+auth:
+  type: noauth
+settings: {}
+examples: ./.resources/ACCESS TOKEN.resources/examples
+order: 1000

@@ -1,0 +1,78 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/services/data/v68.0/sobjects/LEAD"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \  \"FirstName\": \"{{$randomFirstName}}\",\r
+
+      \  \"LastName\": \"{{$randomLastName}}\",\r
+
+      \  \"Company\":\"{{$randomCompanyName}}\",\r
+
+      \  \"Email\": \"{{$randomEmail}}\",\r
+
+      \  \"Phone\": \"{{$randomPhoneNumber}}\",\r
+
+      \  \"MobilePhone\":\"{{$randomPhoneNumber}}\",\r
+
+      \  \"Title\": \"{{$randomJobTitle}}\",\r
+
+      \   \"Website\": \"{{$randomUrl}}\",\r
+
+      \     \"Street\": \"{{$randomStreetAddress}}\",\r
+
+      \    \"City\": \"{{$randomCity}}\",\r
+
+      \    \"State\": \"Maharashtra\",\r
+
+      \    \"postalCode\": \"{{$randomInt}}\",\r
+
+      \    \"country\": \"India\",\r
+
+      \  \"LeadSource\": \"Web\",\r
+
+      \  \"Status\": \"Open - Not Contacted\",\r
+
+      \  \"Industry\":\"Techology\",\r
+
+      \  \"NumberOfEmployees\":250,\r
+
+      \  \"AnnualRevenue\": 5000000,\r
+
+      \  \"Description\":\"{{$randomJobDescriptor}}\"\r
+
+      }\r\n"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Date: Thu, 17 Dec 2026 04:22:51 GMT
+    Content-Type: application/json;charset=UTF-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Sforce-Limit-Info: api-usage=3/15000
+    Vary: Accept-Encoding
+    Content-Encoding: gzip
+    Location: /services/data/v68.0/sobjects/Lead/00QgL00000nAr8TUAS
+    Cache-Control: no-cache,must-revalidate,max-age=0,no-store,private
+    X-Content-Type-Options: nosniff
+    Strict-Transport-Security: max-age=63072000; includeSubDomains
+    x-sfdc-trace-flags: "01"
+    X-Robots-Tag: none
+    Permissions-Policy: unload=*
+    Server: sfdcedge
+    X-SFDC-Request-Id: 37b17b7e05f0ab941698bc49a880d7c3
+    X-Request-Id: 37b17b7e05f0ab941698bc49a880d7c3
+    X-SFDC-Edge-Cache: none
+  body:
+    type: text
+    content: |-
+      {
+          "id": "00QgL00000nAr8TUAS",
+          "success": true,
+          "errors": []
+      }
+order: 1000

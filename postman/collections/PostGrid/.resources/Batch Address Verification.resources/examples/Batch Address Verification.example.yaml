@@ -1,0 +1,104 @@
+$kind: http-example
+request:
+  url: https://api.postgrid.com/v1/addver/verifications/batch
+  method: POST
+  headers:
+    Content-Type: application/json
+    x-api-key: "{{api key}}"
+  body:
+    type: json
+    content: |-
+      {
+          "addresses": [
+              {
+                  "line1": "145 mulberry st ph d",
+                  "city": "new york",
+                  "provinceOrState": "new york",
+                  "postalOrZip": "10013",
+                  "country": "US"
+              },
+              {
+                  "line1": "90 canal st",
+                  "city": "boston",
+                  "provinceOrState": "ma",
+                  "country": "US"
+              }
+          ]
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Date: Wed, 16 Dec 2026 07:20:56 GMT
+    Content-Type: application/json; charset=utf-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    content-security-policy: "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=15552000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    vary: Origin
+    access-control-allow-credentials: "true"
+    x-ratelimit-limit: "5"
+    x-ratelimit-remaining: "4"
+    x-ratelimit-reset: "1797405658"
+    etag: W/"266-CXIZIy98766sVD5HEAI8GvSFo88"
+    cf-cache-status: DYNAMIC
+    Report-To: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MDpzRRcmZ%2BuOfxPpzwKIq8UDxLzn0eiuLrMO0HqG9dJScKLrW4E2p%2F8tvNyEX1q0Y3nvHlbsDx3uDJRgutL4CmzjJu4ywTqBPhJL8Shtb3fVU7iC6JjLHe9V9YCe23amdvN2Y3hYw0xt9CN%2B3BSD"}]}'
+    Nel: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+    Content-Encoding: br
+    Server: cloudflare
+    CF-RAY: a6abeda20dd25e5e-SIN
+    alt-svc: h3=":443"; ma=86400
+  body:
+    type: text
+    content: |-
+      {
+          "status": "success",
+          "message": "Verified address batch successfully.",
+          "data": {
+              "results": [
+                  {
+                      "verifiedAddress": {
+                          "line1": "145 MULBERRY ST PH D",
+                          "city": "NEW YORK",
+                          "postalOrZip": "10013",
+                          "provinceOrState": "NY",
+                          "provinceOrStateName": "NEW YORK",
+                          "country": "us",
+                          "countryName": "UNITED STATES",
+                          "zipPlus4": "5230",
+                          "status": "corrected",
+                          "errors": {}
+                      }
+                  },
+                  {
+                      "verifiedAddress": {
+                          "line1": "90 CANAL ST",
+                          "city": "BOSTON",
+                          "postalOrZip": "02114",
+                          "provinceOrState": "MA",
+                          "provinceOrStateName": "MASSACHUSETTS",
+                          "country": "us",
+                          "countryName": "UNITED STATES",
+                          "zipPlus4": "2018",
+                          "status": "failed",
+                          "errors": {
+                              "line1": [
+                                  "Missing Value: Suite identifier"
+                              ]
+                          }
+                      }
+                  }
+              ]
+          }
+      }
+order: 1000

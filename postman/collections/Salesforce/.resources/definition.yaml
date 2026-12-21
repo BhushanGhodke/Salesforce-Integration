@@ -1,0 +1,5 @@
+$kind: collection
+description: ""
+variables:
+  - key: salesforce_access_token_0233
+    secret: true

@@ -1,0 +1,9 @@
+$kind: collection
+description: ""
+variables:
+  - key: zoho_oauth_token_0nm5
+    secret: true
+  - key: zoho_oauth_token_04it
+    secret: true
+  - key: zoho_oauth_token_0gcu
+    secret: true

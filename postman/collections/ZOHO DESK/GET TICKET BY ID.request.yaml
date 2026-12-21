@@ -1,0 +1,10 @@
+$kind: http-request
+url: https://desk.zoho.in/api/v1/tickets/289739000000383001
+method: GET
+headers:
+  Authorization: Zoho-oauthtoken {{zoho_oauth_token_04it}}
+auth:
+  type: noauth
+settings: {}
+examples: ./.resources/GET TICKET BY ID.resources/examples
+order: 3000

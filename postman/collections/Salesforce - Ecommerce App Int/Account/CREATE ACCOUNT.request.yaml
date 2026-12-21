@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/sobjects/Account"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"Name\":\"Bhushan_Salesforce\"\r
+
+    }"
+settings: {}
+examples: ./.resources/CREATE ACCOUNT.resources/examples
+order: 3000

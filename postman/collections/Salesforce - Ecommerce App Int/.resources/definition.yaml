@@ -1,0 +1,14 @@
+$kind: collection
+auth:
+  - id: 415764b6-11b0-4280-bebc-8375c8396053
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      clientId: "{{client_Id}}"
+      accessTokenUrl: "{{token_url}}"
+      authUrl: "{{authorize_url}}"
+      addTokenTo: header
+      clientSecret: "{{client_secret}}"
+      client_authentication: body
+      grant_type: authorization_code_with_pkce
+      useBrowser: true

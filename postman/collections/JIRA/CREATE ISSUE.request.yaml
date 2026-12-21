@@ -1,0 +1,66 @@
+$kind: http-request
+url: https://salesforcegiant.atlassian.net/rest/api/3/issue
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"fields\": {\r
+
+    \        \"project\": {\r
+
+    \            \"key\": \"WM\"\r
+
+    \        },\r
+
+    \        \"summary\": \"Testing JIRA integration from Postman\",\r
+
+    \        \"description\": {\r
+
+    \            \"type\": \"doc\",\r
+
+    \            \"version\": 1,\r
+
+    \            \"content\": [\r
+
+    \                {\r
+
+    \                    \"type\": \"paragraph\",\r
+
+    \                    \"content\": [\r
+
+    \                        {\r
+
+    \                            \"type\": \"text\",\r
+
+    \                            \"text\": \"This issue is created using Postman Basic Authentication.\"\r
+
+    \                        }\r
+
+    \                    ]\r
+
+    \                }\r
+
+    \            ]\r
+
+    \        },\r
+
+    \        \"issuetype\": {\r
+
+    \            \"name\": \"Task\"\r
+
+    \        }\r
+
+    \    }\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    username: bhushanghodke1500@gmail.com
+    password: "{{JIRA Token}}"
+settings: {}
+order: 1000

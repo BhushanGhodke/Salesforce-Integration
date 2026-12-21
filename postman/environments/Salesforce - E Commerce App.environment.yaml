@@ -1,0 +1,12 @@
+name: Salesforce - E Commerce App
+values:
+  - key: client_Id
+    value: ""
+  - key: client_secret
+    value: ""
+  - key: token_url
+    value: ""
+  - key: authorize_url
+    value: ""
+  - key: base_url
+    value: ""

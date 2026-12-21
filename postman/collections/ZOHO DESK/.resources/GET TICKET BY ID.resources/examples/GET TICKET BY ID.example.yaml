@@ -1,0 +1,107 @@
+$kind: http-example
+request:
+  url: https://desk.zoho.in/api/v1/tickets/289739000000383001
+  method: GET
+  headers:
+    Authorization: Zoho-oauthtoken {{zoho_oauth_token_04it}}
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: ZGS
+    Date: Mon, 14 Dec 2026 14:23:27 GMT
+    Content-Type: application/json;charset=UTF-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Content-Type-Options: nosniff
+    Content-Disposition: attachment;
+    X-Download-Options: noopen
+    X-XSS-Protection: 1; mode=block
+    Cache-Control: private,no-cache,no-store,max-age=0,must-revalidate
+    Pragma: no-cache
+    Expires: Thu, 01 Jan 1970 00:00:00 GMT
+    X-Frame-Options: SAMEORIGIN
+    Set-Cookie: zd_group_name=2672f70f9ad62f8fe6541476cab1a9401c1a413c9c1ee70977e7225c4f1ced26;Path=/;Domain=desk.zoho.in;Secure=true;HttpOnly=true;SameSite=Strict
+    Content-Security-Policy: default-src 'none' ;script-src 'none' ;report-uri https://logsapi.zoho.in/csplog?service=support;
+    X-Rate-Limit-Remaining-v3: "4986"
+    X-Rate-Limit-Request-Weight-v3: "1"
+    isAssignmentRuleApplied: "false"
+    isSLAApplied: "false"
+    isWFRuleApplied: "false"
+    Strict-Transport-Security: max-age=64072000; includeSubDomains; preload
+    Content-Encoding: gzip
+  body:
+    type: text
+    content: |-
+      {
+          "modifiedTime": "2026-12-13T04:55:13.000Z",
+          "subCategory": null,
+          "statusType": "Open",
+          "subject": "Internet Issue",
+          "dueDate": null,
+          "departmentId": "289739000000010772",
+          "channel": "Phone",
+          "onholdTime": null,
+          "language": null,
+          "source": {
+              "appName": null,
+              "extId": null,
+              "permalink": null,
+              "type": "SYSTEM",
+              "uuid": null,
+              "appPhotoURL": null
+          },
+          "resolution": null,
+          "sharedDepartments": [],
+          "closedTime": null,
+          "approvalCount": "0",
+          "isOverDue": false,
+          "isTrashed": false,
+          "createdTime": "2026-12-13T04:55:13.000Z",
+          "id": "289739000000383001",
+          "isResponseOverdue": false,
+          "customerResponseTime": "2026-12-13T04:55:13.000Z",
+          "productId": null,
+          "contactId": "289739000000382001",
+          "threadCount": "0",
+          "secondaryContacts": [],
+          "priority": null,
+          "classification": null,
+          "commentCount": "0",
+          "taskCount": "0",
+          "accountId": null,
+          "phone": null,
+          "webUrl": "https://desk.zoho.in/support/software/ShowHomePage.do#Cases/dv/289739000000383001",
+          "isSpam": false,
+          "status": "Open",
+          "entitySkills": [],
+          "ticketNumber": "101",
+          "sentiment": null,
+          "customFields": {},
+          "isArchived": false,
+          "description": null,
+          "timeEntryCount": "0",
+          "channelRelatedInfo": null,
+          "responseDueDate": null,
+          "isDeleted": false,
+          "modifiedBy": "289739000000064001",
+          "followerCount": "0",
+          "email": null,
+          "layoutDetails": {
+              "id": "289739000000011350",
+              "layoutName": "Software"
+          },
+          "channelCode": null,
+          "isFollowing": false,
+          "cf": {},
+          "slaId": null,
+          "layoutId": "289739000000011350",
+          "assigneeId": "289739000000064001",
+          "createdBy": "289739000000064001",
+          "teamId": null,
+          "tagCount": "0",
+          "attachmentCount": "0",
+          "isEscalated": false,
+          "category": null
+      }
+order: 1000

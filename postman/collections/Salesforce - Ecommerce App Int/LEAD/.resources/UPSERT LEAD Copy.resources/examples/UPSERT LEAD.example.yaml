@@ -1,0 +1,77 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/services/data/v68.0/sobjects/LEAD/External_Id__c/LEAD-{{$randomInt}}"
+  method: PATCH
+  body:
+    type: json
+    content: "{\r
+
+      \  \"FirstName\": \"{{$randomFirstName}}\",\r
+
+      \  \"LastName\": \"{{$randomLastName}}\",\r
+
+      \  \"Company\":\"{{$randomCompanyName}}\",\r
+
+      \  \"Email\": \"{{$randomEmail}}\",\r
+
+      \  \"Phone\": \"{{$randomPhoneNumber}}\",\r
+
+      \  \"MobilePhone\":\"{{$randomPhoneNumber}}\",\r
+
+      \  \"Title\": \"{{$randomJobTitle}}\",\r
+
+      \   \"Website\": \"{{$randomUrl}}\",\r
+
+      \     \"Street\": \"{{$randomStreetAddress}}\",\r
+
+      \    \"City\": \"{{$randomCity}}\",\r
+
+      \    \"State\": \"Maharashtra\",\r
+
+      \    \"postalCode\": \"{{$randomInt}}\",\r
+
+      \    \"country\": \"India\",\r
+
+      \  \"LeadSource\": \"Web\",\r
+
+      \  \"Status\": \"Open - Not Contacted\",\r
+
+      \  \"Industry\":\"Techology\",\r
+
+      \  \"NumberOfEmployees\":250,\r
+
+      \  \"AnnualRevenue\": 5000000,\r
+
+      \  \"Description\":\"{{$randomJobDescriptor}}\"\r
+
+      }\r\n"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Date: Thu, 17 Dec 2026 04:28:36 GMT
+    Content-Type: application/json;charset=UTF-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Sforce-Limit-Info: api-usage=5/15000
+    Location: /services/data/v68.0/sobjects/Lead/00QgL00000nB2iDUAS
+    x-sfdc-trace-flags: "01"
+    Cache-Control: no-cache,must-revalidate,max-age=0,no-store,private
+    X-Robots-Tag: none
+    Strict-Transport-Security: max-age=63072000; includeSubDomains
+    X-Content-Type-Options: nosniff
+    Permissions-Policy: unload=*
+    Server: sfdcedge
+    X-SFDC-Request-Id: 7c78511edc9ca20a92acaf8a83817b0c
+    X-Request-Id: 7c78511edc9ca20a92acaf8a83817b0c
+    X-SFDC-Edge-Cache: none
+  body:
+    type: text
+    content: |-
+      {
+          "id": "00QgL00000nB2iDUAS",
+          "success": true,
+          "errors": [],
+          "created": true
+      }
+order: 1000

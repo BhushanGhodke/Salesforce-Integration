@@ -1,0 +1,24 @@
+workspace:
+  id: ""
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Salesforce - Ecommerce App Int: 24909409-34bf5502-d89b-4bca-bd4f-e19b5854b83a
+    ../postman/collections/PostGrid: 24909409-703d189a-3a7f-4a78-b18c-eddd4e8e8adf
+    ../postman/collections/ZOHO DESK: 24909409-21913a63-d4e2-46da-b494-29b85430ea84
+    ../postman/collections/FrequencyAPI: 24909409-29c1ace2-dc68-4b03-910c-3468c9cb59f7
+    ../postman/collections/JIRA: 24909409-9f604c8c-1476-4625-9f24-545eac80b98f
+    ../postman/collections/OpenCage Geocoder: 24909409-0f99aa1d-4dd1-41af-8c82-8a4ebac3da41
+    ../postman/collections/Salesforce: 24909409-8eb78bea-8004-47d7-9752-f1158c8624fc
+  environments:
+    ../postman/environments/ZOHO.environment.yaml: 24909409-025bcfe3-7a49-49b3-b0fe-fdc071f1363f
+    ../postman/environments/Salesforce - E Commerce App.environment.yaml: 24909409-853311d6-f7fe-406b-9bcb-062598b64f90
+    ../postman/environments/Salesforce Dev Sandbox.environment.yaml: 24909409-de677400-ecfc-4091-82da-d08b55252bb2
+    ../postman/environments/POSTGRID.environment.yaml: 24909409-e824e954-2510-4408-96fa-5959a5d407d8
+    ../postman/environments/Open cage.environment.yaml: 24909409-f75c426d-3f6d-432e-bf65-32956cdddaeb
+  globals:
+    ../postman/globals/workspace.globals.yaml: 2221b56f-d75c-4762-82a9-9381b8505a6a
+  flows:
+    ../postman/flows/New flow.flow: 6b113ef4faa0a3bfd487ef41

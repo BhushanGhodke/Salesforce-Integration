@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0"
+method: GET
+settings: {}
+order: 4000

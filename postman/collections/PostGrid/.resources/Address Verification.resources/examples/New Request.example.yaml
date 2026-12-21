@@ -1,0 +1,112 @@
+$kind: http-example
+request:
+  url: https://api.postgrid.com/v1/addver/verifications?includeDetails=true&geocode=true
+  method: POST
+  headers:
+    x-api-key: "{{api key}}"
+  queryParams:
+    includeDetails: "true"
+    geocode: "true"
+  body:
+    type: urlencoded
+    content:
+      address[line1]: 251 E 13th St
+      address[line2]: ""
+      address[city]: new york city
+      address[provinceOrState]: ny
+      address[postalOrZip]: ""
+      address[country]: us
+      address[recipient]: Milk Bar
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Date: Tue, 15 Dec 2026 14:28:32 GMT
+    Content-Type: application/json; charset=utf-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    content-security-policy: "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+    cross-origin-opener-policy: same-origin
+    cross-origin-resource-policy: same-origin
+    origin-agent-cluster: ?1
+    referrer-policy: no-referrer
+    strict-transport-security: max-age=15552000; includeSubDomains
+    x-content-type-options: nosniff
+    x-dns-prefetch-control: off
+    x-download-options: noopen
+    x-frame-options: SAMEORIGIN
+    x-permitted-cross-domain-policies: none
+    x-xss-protection: "0"
+    vary: Origin
+    access-control-allow-credentials: "true"
+    x-ratelimit-limit: "5"
+    x-ratelimit-remaining: "4"
+    x-ratelimit-reset: "1797344910"
+    etag: W/"4a6-Uuk/uRMt2S9ZFr8v7fSWFaGF6Ds"
+    cf-cache-status: DYNAMIC
+    Report-To: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ozACOnmDCbt5MX43nKmXmSeXA2MCTa%2F2axpFMFSiKPlWLXXN5YGVyucogSm%2FmfdRZ88vZHYpWchK%2FgmgaAQNeDB9%2F%2BUBcsWUPY1rTFaJI9lXxxUnLzhyZWp5EcpgANoRevYB"}]}'
+    Nel: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+    Content-Encoding: br
+    Server: cloudflare
+    CF-RAY: a6a622731ba98de9-SIN
+    alt-svc: h3=":443"; ma=86400
+  body:
+    type: text
+    content: |-
+      {
+          "status": "success",
+          "message": "Address verification processed.",
+          "data": {
+              "city": "NEW YORK",
+              "country": "us",
+              "countryName": "UNITED STATES",
+              "details": {
+                  "streetName": "13TH",
+                  "streetType": "ST",
+                  "streetDirection": "E",
+                  "preDirection": "E",
+                  "streetNumber": "251",
+                  "suiteID": "A",
+                  "suiteKey": "FRNT",
+                  "county": "NEW YORK",
+                  "countyNum": "61",
+                  "usCensusCMSA": "408",
+                  "usCensusBlockNumber": "2000",
+                  "usCensusTractNumber": "0040.02",
+                  "usCensusFIPS": "36061",
+                  "usCensusMA": "070",
+                  "usCensusMSA": "35620",
+                  "usCongressionalDistrictNumber": "10",
+                  "usStateLegislativeLower": "066",
+                  "usStateLegislativeUpper": "027",
+                  "usMailingsCarrierRoute": "C115",
+                  "usMailingsDpvConfirmationIndicator": "Y",
+                  "usMailingsDpvCrmaIndicator": "N",
+                  "usMailingsDpvFootnote1": "AA",
+                  "usMailingsDpvFootnote2": "BB",
+                  "usMailingsElotAscDesc": "A",
+                  "usMailingsElotSequenceNumber": "0297",
+                  "usMailingsRecordTypeCode": "H",
+                  "usMailingsSuiteLinkReturnCode": "A",
+                  "usPostnetBarcode": "/100035646735/",
+                  "residential": false,
+                  "vacant": true
+              },
+              "errors": {
+                  "line1": [
+                      "Alternate: Suite identifier"
+                  ],
+                  "city": [
+                      "Alternate: Municipality"
+                  ]
+              },
+              "line1": "251 E 13TH ST FRNT A",
+              "postalOrZip": "10003",
+              "provinceOrState": "NY",
+              "provinceOrStateName": "NEW YORK",
+              "recipient": "MILK BAR",
+              "status": "corrected",
+              "zipPlus4": "5646"
+          }
+      }
+order: 1000

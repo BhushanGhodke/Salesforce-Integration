@@ -1,0 +1,29 @@
+$kind: http-request
+url: https://api.postgrid.com/v1/addver/verifications/batch
+method: POST
+headers:
+  Content-Type: application/json
+  x-api-key: "{{api key}}"
+body:
+  type: json
+  content: |-
+    {
+        "addresses": [
+            {
+                "line1": "145 mulberry st ph d",
+                "city": "new york",
+                "provinceOrState": "new york",
+                "postalOrZip": "10013",
+                "country": "US"
+            },
+            {
+                "line1": "90 canal st",
+                "city": "boston",
+                "provinceOrState": "ma",
+                "country": "US"
+            }
+        ]
+    }
+settings: {}
+examples: ./.resources/Batch Address Verification.resources/examples
+order: 3000

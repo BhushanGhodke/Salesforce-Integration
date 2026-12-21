@@ -1,0 +1,10 @@
+$kind: http-request
+url: https://api.freecurrencyapi.com/v1/historical?date=2026-12-13&currencies=INR
+method: GET
+headers:
+  apikey: fca_live_Lk2PiV4rGba4h1wHxxwjvmOrgr11WUGmubc0vRiY
+queryParams:
+  date: 2026-12-13
+  currencies: INR
+settings: {}
+order: 3000

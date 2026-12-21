@@ -1,0 +1,10 @@
+name: Salesforce Dev Sandbox
+values:
+  - key: clientId
+    value: ""
+  - key: clientSecret
+    value: ""
+  - key: token
+    value: ""
+  - key: JIRA Token
+    value: ""

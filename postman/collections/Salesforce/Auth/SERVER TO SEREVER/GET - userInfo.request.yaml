@@ -1,0 +1,9 @@
+$kind: http-request
+url: https://orgfarm-947c97bbd9-dev-ed.develop.my.salesforce.com/services/oauth2/userinfo
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{salesforce_access_token_0233}}"
+settings: {}
+order: 3000

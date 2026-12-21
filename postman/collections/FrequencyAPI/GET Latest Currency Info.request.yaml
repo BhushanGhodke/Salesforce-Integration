@@ -1,0 +1,10 @@
+$kind: http-request
+url: https://api.freecurrencyapi.com/v1/latest?base_currency=USD&currencies=EUR,INR,GBP
+method: GET
+headers:
+  apikey: fca_live_Lk2PiV4rGba4h1wHxxwjvmOrgr11WUGmubc0vRiY
+queryParams:
+  base_currency: USD
+  currencies: EUR,INR,GBP
+settings: {}
+order: 2000

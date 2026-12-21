@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/services/data/v68.0/sobjects/Account"
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"Name\":\"Bhushan_Salesforce\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Date: Wed, 16 Dec 2026 16:57:02 GMT
+    Content-Type: application/json;charset=UTF-8
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    Sforce-Limit-Info: api-usage=6/15000
+    Content-Encoding: gzip
+    x-sfdc-trace-flags: "01"
+    X-Content-Type-Options: nosniff
+    X-Robots-Tag: none
+    Location: /services/data/v68.0/sobjects/Account/001gL00002LPNvZQAX
+    Strict-Transport-Security: max-age=63072000; includeSubDomains
+    Vary: Accept-Encoding
+    Cache-Control: no-cache,must-revalidate,max-age=0,no-store,private
+    Permissions-Policy: unload=*
+    Server: sfdcedge
+    X-SFDC-Request-Id: 0fdc1cdae4c773ff3f2c570b1795a124
+    X-Request-Id: 0fdc1cdae4c773ff3f2c570b1795a124
+    X-SFDC-Edge-Cache: none
+  body:
+    type: text
+    content: |-
+      {
+          "id": "001gL00002LPNvZQAX",
+          "success": true,
+          "errors": []
+      }
+order: 1000

@@ -1,0 +1,49 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/sobjects/LEAD/External_Id__c/LEAD-{{$randomInt}}"
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"FirstName\": \"{{$randomFirstName}}\",\r
+
+    \  \"LastName\": \"{{$randomLastName}}\",\r
+
+    \  \"Company\":\"{{$randomCompanyName}}\",\r
+
+    \  \"Email\": \"{{$randomEmail}}\",\r
+
+    \  \"Phone\": \"{{$randomPhoneNumber}}\",\r
+
+    \  \"MobilePhone\":\"{{$randomPhoneNumber}}\",\r
+
+    \  \"Title\": \"{{$randomJobTitle}}\",\r
+
+    \   \"Website\": \"{{$randomUrl}}\",\r
+
+    \     \"Street\": \"{{$randomStreetAddress}}\",\r
+
+    \    \"City\": \"{{$randomCity}}\",\r
+
+    \    \"State\": \"Maharashtra\",\r
+
+    \    \"postalCode\": \"{{$randomInt}}\",\r
+
+    \    \"country\": \"India\",\r
+
+    \  \"LeadSource\": \"Web\",\r
+
+    \  \"Status\": \"Open - Not Contacted\",\r
+
+    \  \"Industry\":\"Techology\",\r
+
+    \  \"NumberOfEmployees\":250,\r
+
+    \  \"AnnualRevenue\": 5000000,\r
+
+    \  \"Description\":\"{{$randomJobDescriptor}}\"\r
+
+    }\r\n"
+settings: {}
+examples: ./.resources/UPSERT LEAD Copy.resources/examples
+order: 3000

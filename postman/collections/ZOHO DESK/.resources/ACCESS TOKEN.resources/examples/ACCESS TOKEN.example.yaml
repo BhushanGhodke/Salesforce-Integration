@@ -1,0 +1,40 @@
+$kind: http-example
+request:
+  url: https://accounts.zoho.in/oauth/v2/token
+  method: POST
+  body:
+    type: urlencoded
+    content:
+      client_id: 1000.4JN886JVPI0E6S2ED1MOP4Q6CP2DOC
+      client_secret: 6df72d1450b4e2cf2cddd34c94fb0020bb5798d3fe
+      grant_type: authorization_code
+      code: "{{zoho_oauth_token_0nm5}}"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: ZGS
+    Date: Mon, 14 Dec 2026 14:08:43 GMT
+    Content-Type: application/json;charset=UTF-8
+    Content-Length: "325"
+    Connection: keep-alive
+    Cache-Control: no-store
+    X-Content-Type-Options: nosniff
+    Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.zohocdn.com https://*.zoho.com https://*.zoho.eu https://*.zoho.com.cn https://*.zoho.com.au https://*.zoho.jp https://*.zoho.uk https://*.zoho.sa https://*.zohocloud.ca; report-uri https://logsapi.zoho.in/csplog?service=accounts;
+    Pragma: no-cache
+    Set-Cookie: iamcsr=2eecca68-5998-43ca-bbbb-4e8ae681d4da;path=/;SameSite=Strict;Secure;priority=high
+    X-Frame-Options: SAMEORIGIN
+    Content-Language: en-US
+    Strict-Transport-Security: max-age=64072000; includeSubDomains; preload
+  body:
+    type: text
+    content: |-
+      {
+          "access_token": "{{zoho_oauth_token_04it}}",
+          "refresh_token": "{{zoho_oauth_token_0gcu}}",
+          "scope": "Desk.tickets.CREATE Desk.tickets.READ Desk.tickets.UPDATE",
+          "api_domain": "https://www.zohoapis.in",
+          "token_type": "Bearer",
+          "expires_in": 3600
+      }
+order: 1000

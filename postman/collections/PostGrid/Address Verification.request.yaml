@@ -1,0 +1,57 @@
+$kind: http-request
+url: https://api.postgrid.com/v1/addver/verifications?includeDetails=true&geocode=true
+method: POST
+headers:
+  x-api-key: "{{api key}}"
+queryParams:
+  - key: includeDetails
+    value: "true"
+    $type: |-
+      {
+        "type": "",
+        "format": "",
+        "required": false,
+        "deprecated": false,
+        "default": "",
+        "enum": [],
+        "pattern": "",
+        "minLength": "",
+        "maxLength": "",
+        "minItems": "",
+        "maxItems": "",
+        "minimum": "",
+        "maximum": "",
+        "uniqueItems": false
+      }
+  - key: geocode
+    value: "true"
+    $type: |-
+      {
+        "type": "",
+        "format": "",
+        "required": false,
+        "deprecated": false,
+        "default": "",
+        "enum": [],
+        "pattern": "",
+        "minLength": "",
+        "maxLength": "",
+        "minItems": "",
+        "maxItems": "",
+        "minimum": "",
+        "maximum": "",
+        "uniqueItems": false
+      }
+body:
+  type: urlencoded
+  content:
+    address[line1]: 251 E 13th St
+    address[line2]: ""
+    address[city]: new york city
+    address[provinceOrState]: ny
+    address[postalOrZip]: ""
+    address[country]: us
+    address[recipient]: Milk Bar
+settings: {}
+examples: ./.resources/Address Verification.resources/examples
+order: 1000

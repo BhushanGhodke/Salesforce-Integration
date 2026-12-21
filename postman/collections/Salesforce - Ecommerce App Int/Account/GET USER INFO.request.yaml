@@ -1,0 +1,5 @@
+$kind: http-request
+url: https://login.salesforce.com/services/oauth2/userinfo
+method: GET
+settings: {}
+order: 2000

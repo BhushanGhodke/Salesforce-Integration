@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/sobjects/Lead/External_Id__c/LEAD-589"
+method: GET
+settings: {}
+order: 3000

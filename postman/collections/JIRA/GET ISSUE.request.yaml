@@ -1,0 +1,33 @@
+$kind: http-request
+url: https://salesforcegiant.atlassian.net/rest/api/3/issue/:issueIdOrKey
+method: GET
+headers:
+  Content-Type: application/json
+  Accept: application/json
+pathVariables:
+  - key: issueIdOrKey
+    value: "10000"
+    $type: |-
+      {
+        "type": "",
+        "format": "",
+        "required": false,
+        "deprecated": false,
+        "default": "",
+        "enum": [],
+        "pattern": "",
+        "minLength": "",
+        "maxLength": "",
+        "minItems": "",
+        "maxItems": "",
+        "minimum": "",
+        "maximum": "",
+        "uniqueItems": false
+      }
+auth:
+  type: basic
+  credentials:
+    username: bhushanghodke1500@gmail.com
+    password: "{{JIRA Token}}"
+settings: {}
+order: 2000

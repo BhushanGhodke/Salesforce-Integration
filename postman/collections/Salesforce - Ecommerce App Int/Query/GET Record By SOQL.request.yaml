@@ -1,0 +1,25 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/query/?q=SELECT id, Name, Email, External_Id__c, Phone FROM Lead WHERE External_Id__c!=null"
+method: GET
+queryParams:
+  - key: q
+    value: SELECT id, Name, Email, External_Id__c, Phone FROM Lead WHERE External_Id__c!=null
+    $type: |-
+      {
+        "type": "",
+        "format": "",
+        "required": false,
+        "deprecated": false,
+        "default": "",
+        "enum": [],
+        "pattern": "",
+        "minLength": "",
+        "maxLength": "",
+        "minItems": "",
+        "maxItems": "",
+        "minimum": "",
+        "maximum": "",
+        "uniqueItems": false
+      }
+settings: {}
+order: 1000

@@ -1,0 +1,9 @@
+$kind: http-request
+url: https://orgfarm-947c97bbd9-dev-ed.develop.my.salesforce.com/services/data/v66.0/sobjects/
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+settings: {}
+order: 2000

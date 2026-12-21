@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{base_url}}/services/data/v68.0/sobjects/Account/001gL00002L4FzTQAV"
+method: GET
+settings: {}
+order: 1000
