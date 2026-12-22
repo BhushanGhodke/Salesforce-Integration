@@ -1,7 +1,8 @@
 @RestResource(urlMapping='/v1/AccountController/*')
 global with sharing class AccountController {
 
-    @HttpGet
+/*  Method for Get All Account From Salesforce    
+@HttpGet
     global static List<Account>  getAccountList(){
         RestRequest req= RestContext.request;
         System.debug(System.JSON.serializePretty(req));
@@ -9,6 +10,21 @@ global with sharing class AccountController {
         RestResponse res= RestContext.response;
         System.debug(System.JSON.serializePretty(res));
         return [SELECT Id, Name, Type, Industry FROM Account LIMIT 10];
+    }
+*/
+
+// Method for Get Account Record by AccountId
+
+@HttpGet
+    global static Account  getAccountList(){
+        RestRequest req= RestContext.request;
+        System.debug(System.JSON.serializePretty(req));
+
+        RestResponse res= RestContext.response;
+        System.debug(System.JSON.serializePretty(res));
+        String accountId= req.requestURI.substringAfterLast('/');
+        Account accRecord =[SELECT Id, Name, Rating, Phone, Industry, BillingAddress, ShippingAddress FROM Account WHERE Id=:accountId ];
+        return accRecord;
     }
 
    /* @HttpGet  // only one GET method in Class
@@ -35,6 +51,22 @@ global with sharing class AccountController {
         System.debug(accRecord);
         System.debug(accRecord.Id);
         return accRecord;
+    }
+
+    public class AccountWrapper{
+        public String id;
+        public String name;
+        public BillingAddress billingAddress;
+        public ShippingAddress shippingAddress;
+    }
+
+    public class BillingAddress{
+        public String city;
+
+    }
+
+    public class ShippingAddress{
+        public String city;
     }
 
 }
