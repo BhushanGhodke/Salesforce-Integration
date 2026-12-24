@@ -3,9 +3,9 @@ public with sharing class PostGridAddressVerification {
     public static void veifyStructuredAddress(){
         HttpRequest request = new HttpRequest();
         request.setMethod('POST');
-        request.setEndPoint('https://api.postgrid.com/v1/addver/verifications?includeDetails=false&geocode=true');
-        request.setHeader('Content-Type', 'application/x-www-form-urlencoded');
-        request.setHeader('x-api-key',System.Label.PostGridAPiKey);
+        request.setEndPoint('callout:PostGridAPI'+'/v1/addver/verifications?includeDetails=false&geocode=true');
+       request.setHeader('Content-Type', 'application/x-www-form-urlencoded');
+      //  request.setHeader('x-api-key',System.Label.PostGridAPiKey);
         String requestBody=
                  'address[line1]='+ '251 E 13th St' +
                  '&address[line2]='+ '' + 
